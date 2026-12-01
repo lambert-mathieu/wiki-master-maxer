@@ -1,8 +1,22 @@
 [project]
 name = "wiki-master-maxer"
 version = "0.1.0"
+description = "Opens WikiMasters card packs automatically, at a human pace."
+readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "setuptools>=84.2.1",
     "undetected-chromedriver>=3.5.5",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]

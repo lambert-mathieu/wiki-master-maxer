@@ -2,3 +2,4 @@
 __pycache__/
 chrome_profile/
 debug/
+.ruff_cache/
